@@ -1,0 +1,10 @@
+{
+  "appId": "com.brhub.mobile",
+  "appName": "BR Hub",
+  "webDir": "www",
+  "loggingBehavior": "none",
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}

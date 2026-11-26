@@ -1,0 +1,21 @@
+{
+  "name": "br-hub-capacitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BR Hub — dashboard offline para Android basado en Capacitor.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "cap:sync": "npm run build && cap sync android",
+    "android:debug": "npm run cap:sync && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/core": "8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
